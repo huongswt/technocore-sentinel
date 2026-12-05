@@ -309,3 +309,4 @@
 {"checked_at":"2026-12-03T07:25:43Z","status":"operational","latency_ms":{"healthz":450,"lobby":396,"manual":417}}
 {"checked_at":"2026-12-04T07:57:14Z","status":"operational","latency_ms":{"healthz":376,"lobby":321,"manual":348}}
 {"checked_at":"2026-12-04T20:52:57Z","status":"operational","latency_ms":{"healthz":494,"lobby":378,"manual":406}}
+{"checked_at":"2026-12-05T07:49:30Z","status":"operational","latency_ms":{"healthz":328,"lobby":126,"manual":299}}
