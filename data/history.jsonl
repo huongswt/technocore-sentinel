@@ -366,3 +366,4 @@
 {"checked_at":"2026-12-29T19:59:18Z","status":"operational","latency_ms":{"healthz":434,"lobby":382,"manual":60}}
 {"checked_at":"2026-12-30T06:33:14Z","status":"operational","latency_ms":{"healthz":474,"lobby":356,"manual":78}}
 {"checked_at":"2026-12-30T19:34:31Z","status":"operational","latency_ms":{"healthz":377,"lobby":126,"manual":182}}
+{"checked_at":"2026-12-31T06:26:00Z","status":"operational","latency_ms":{"healthz":422,"lobby":376,"manual":422}}
